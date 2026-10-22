@@ -64,7 +64,7 @@ python3 -u scripts/full_bayesian_model.py \
 	--label $4ve_unconstrained \
 	&> output/$4ve_unconstrained.log
 
-# assuming BD viral loads are all between 0 and 1
+# assuming suppressed viral loads are all between 0 and 1
 python3 -u scripts/full_bayesian_model.py \
 	--copiesDat $1 \
 	--periodDat $2 \
@@ -75,7 +75,7 @@ python3 -u scripts/full_bayesian_model.py \
 	--label $4ve_constrained_0_1 \
 	&> output/$4ve_constrained_0_1.log
 
-# assuming BD viral loads are all between 39 and 40
+# assuming suppressed viral loads are all between 39 and 40
 python3 -u scripts/full_bayesian_model.py \
 	--copiesDat $1 \
 	--periodDat $2 \

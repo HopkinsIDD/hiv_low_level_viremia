@@ -99,7 +99,7 @@ def format_d_p_d(copies_dat, period_dat, v_win):
 	# read in viral load data, sort by individual and round
 	d = pd.read_csv(copies_dat, sep='\t').\
 		query('~copies.isnull()').\
-		sort_values(by=['study_id', 'round'])
+		sort_values(by=['int_date', 'study_id'])
 	# unique LODs
 	LODs = d.lod.drop_duplicates().sort_values().values
 	# add indicator for tx availability
@@ -160,7 +160,6 @@ def format_d_p_d(copies_dat, period_dat, v_win):
 		assign(
 			study_idDonor = lambda k: [[i.study_idDonor]*len(i.donor_copies_round) for idx, i in k.iterrows()],
 			sexDonor = lambda k: [[i.sexDonor]*len(i.donor_copies_round) for idx, i in k.iterrows()])
-
 	keep_vl = pd.concat([
 			d.query('round <= last_arvmedFalse')[['study_id', 'round', 'sex']],
 			pd.DataFrame({
@@ -171,8 +170,8 @@ def format_d_p_d(copies_dat, period_dat, v_win):
 		sort_values(by=['study_id', 'round']).\
 		assign(obs_idx = lambda k: np.arange(k.shape[0])+1)
 	'''
-	keep_vl = d[['study_id', 'round', 'sex', 'tx_avail', 'tx', 'prev_putative_tx', 'lod', 'copies']].\
-		sort_values(by=['study_id', 'round']).\
+	keep_vl = d.sort_values(by=['int_date', 'study_id'])\
+		[['study_id', 'round', 'sex', 'tx_avail', 'tx', 'prev_putative_tx', 'lod', 'copies']].\
 		assign(obs_idx = lambda k: np.arange(k.shape[0])+1)
 	# add individual level identifiers
 	keep_vl = keep_vl.merge(

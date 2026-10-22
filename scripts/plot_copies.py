@@ -19,7 +19,7 @@ def run():
 	args = parser.parse_args()
 	config = import_config(args.config)
 	
-	#args.copiesDat = 'data/RCCSdata_R001_R019_vl.tsv'
+	#args.copiesDat = 'data/not_shared/RCCSdata_R001_R019_vl.tsv'
 
 	d = pd.read_csv(args.copiesDat, sep='\t').\
 		query('~copies.isnull()')
@@ -32,19 +32,28 @@ def run():
 	print(f'{(pt_d.query('round <= 10').copies < 400).sum()/pt_d.query('round <= 10').shape[0]}% of pre-treatment viral loads prior to or during round 10 are <400')
 	print(f'{(pt_d.query('round > 10').copies < 400).sum()/pt_d.query('round > 10').shape[0]}% of pre-treatment viral loads after round 10 are <400')
 	plot_style()
-	bd_val = 100
-	fig, axs = plt.subplots(1,2, figsize=(6.4*2, 4.8), constrained_layout=True)
-	b0 = axs[0].hist(np.log10(np.where(pt_d.query('round <= 10').copies <400, bd_val, pt_d.query("round <= 10").copies)),
-		bins=np.arange(np.log10(bd_val), log_max_y, 0.1),
+	bd_val = {150: 5, 400: 25}
+	fig, axs = plt.subplots(1,2, figsize=(6.4*2.25, 4.8), constrained_layout=True)
+	b0 = axs[0].hist(np.log10(np.where(pt_d.query('round <= 10').copies.values < pt_d.query('round <= 10').lod.values,
+		pt_d.query('round <= 10').lod.map(bd_val), pt_d.query("round <= 10").copies)),
+		bins = np.hstack([
+			np.log10(list(bd_val.values())[0]),
+			np.log10(list(bd_val.values())[0])+0.1,
+			np.arange(np.log10(list(bd_val.values())[1]), log_max_y, 0.1)]),
 		facecolor='#eaeaea',
 		edgecolor='#333333', zorder=2)
-	b1 = axs[1].hist(np.log10(np.where(pt_d.query('round > 10').copies <400, bd_val, pt_d.query("round > 10").copies)),
-		bins=np.arange(np.log10(bd_val), log_max_y, 0.1),
+	b1 = axs[1].hist(np.log10(np.where(pt_d.query('round > 10').copies.values < pt_d.query('round > 10').lod.values,
+		pt_d.query('round > 10').lod.map(bd_val), pt_d.query("round > 10").copies)),
+		bins = np.hstack([
+			np.log10(list(bd_val.values())[0]),
+			np.log10(list(bd_val.values())[0])+0.1,
+			np.arange(np.log10(list(bd_val.values())[1]), log_max_y, 0.1)]),
 		facecolor='#eaeaea',
 		edgecolor='#333333', zorder=2)
-	vl_ticks = np.hstack([[np.log10(bd_val) + 0.05], np.log10([400, 1000, 10000, 100000, 10**6, 10**7])])
-	vl_labels = ['<400'] + \
-		[f'{np.round(10**k,0).astype(int):,}' if 10**k < 1000000 else f'{int(10**k/1000000)}M'for k in vl_ticks[1:]]
+	vl_ticks = np.hstack([np.log10(list(bd_val.values()))+0.05, np.log10([150, 400, 1000, 10000, 100000, 10**6, 10**7])])
+	print(vl_ticks)
+	vl_labels = ['<150', '<400'] + \
+		[f'{np.round(10**k,0).astype(int):,}' if 10**k < 1000000 else f'{int(10**k/1000000)}M'for k in vl_ticks[2:]]
 	_ = [ax.set_xticks(vl_ticks, labels=vl_labels, fontsize=10) for ax in axs]
 	_ = [ax.set_xlabel('viral load\n(copies/mL)') for ax in axs]
 	_ = [ax.grid(axis='y', color='#eaeaea', zorder=1) for ax in axs]
@@ -56,7 +65,7 @@ def run():
 	axs[1].set_title('2005 through 2020')
 	x_adj = [-0.15, -0.15]
 	for adx,ax in enumerate(axs):
-		ax.text(x_adj[adx], 1.05, list(string.ascii_lowercase)[adx], transform=ax.transAxes, 
+		ax.text(x_adj[adx], 1.05, list(string.ascii_uppercase)[adx], transform=ax.transAxes, 
 			fontsize=12, fontweight='bold', va='top', ha='left')
 
 

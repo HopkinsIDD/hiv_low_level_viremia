@@ -52,7 +52,7 @@ bash scripts/run_plot_main_text_figures.sh
 #### ------------ ####
 #### PLOT SFIGURES ####
 #### ------------ ####
-bash scripts/run_plot_plot_supp_text_figures.sh
+bash scripts/run_plot_supp_text_figures.sh
 
 #### --------------- ####
 #### CALC STATISTICS ####
@@ -62,9 +62,9 @@ python3 scripts/calc_stats.py \
 	--llvPrevDat output/RCCSdata_R016_R020_est_prev_llv.tsv \
 	--periodDat 'data/not_shared/donor-all_recipient-all.tsv' 'data/not_shared/donor-all_recipient-exclusivelymonogamous.tsv' \
 	--periodDatLabels 'donor-all_recipient-all' 'donor-all_recipient-exclusivelymonogamous' \
-	--mergedPeriodDat = 'data/not_shared/prox4.0_donor-noacute_recipient-exclusivelymonogamous_RCCSdata_R001_R019_all_copies_merged_p_d.tsv' \
+	--mergedPeriodDat 'data/not_shared/prox4.0_donor-noacute_recipient-exclusivelymonogamous_RCCSdata_R001_R019_all_copies_merged_p_d.tsv' \
 	--mergedPeriodDatLabels 'merged_donor-noacute_recipient-exclusivelymonogamous' \
-	--linkageDat output/couples_linkage_sum.tsv \
+	--linkageDat output/genetic_linkage/couples_linkage_sum.tsv \
 	--fitDat \
 		'output/ve_constrained' \
 		'output/ve_constrained_sex' \
@@ -90,6 +90,7 @@ python3 scripts/calc_stats.py \
 	--fitCompare output/transmission_model_selection.tsv \
 	--sampledRiskDat output/simulated_trajectory_risk.tsv \
 	--fixedRiskDat output/fixed_simulated_trajectory_risk_sum.tsv \
-	--sampledReboundRate output/rccs_r1_r20_vl_pairs_treated_uniq_llv_fit_mcmc_all.tsv \
+	--sampledReboundRate output/est_rebound/RCCSdata_R001_R020_tx_vl_pairs_uniq_llv_mcmc_50_all.tsv \
+
 
 /Applications/datatooltk/bin/datatooltk --csv output/statistics.csv --output output/statistics.dbtex --csv-encoding UTF-8

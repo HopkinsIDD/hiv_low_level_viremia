@@ -367,7 +367,7 @@ def run():
 
 	axs[3] = plot_periods(axs[3], period_dat, config)
 	in_ax = axs[3].inset_axes(
-		[0.00, 0.5, 0.39, 0.39],
+		[-0.019, 0.4, 0.475, 0.475],
 		transform=axs[3].transAxes, zorder=10)
 	img = plt.imread('figures/model_fig.jpg')
 	in_ax.imshow(img, interpolation='none', zorder=1)

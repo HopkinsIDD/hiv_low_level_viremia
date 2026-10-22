@@ -182,7 +182,7 @@ def plot_rr(ax, rr_sum, config):
 	ax.set_xlim(rr_sum.v.min() - 0.025*v_range, rr_sum.v.max() + 0.025*v_range)
 	#axs.set_xlabel(r'viral load (log$_{10}$ copies/mL)')
 	ax.set_xlabel(r'viral load (copies/mL)', size=14)
-	ax.set_ylabel(f'rate ratio \n v. {int(np.round(rr_sum.ref.iloc[0]/1000)*1000):,}' + r' log$_{10}$ copies/mL', size=14)
+	ax.set_ylabel(f'rate ratio \n v. {int(np.round(rr_sum.ref.iloc[0]/1000)*1000):,}' + r' copies/mL', size=14)
 	ax.tick_params(axis='y', which='major', labelsize=10)
 	ax.set_xticks(np.log10([200, 400, 600, 800, 1000]),
 		labels = ['200', '400', '600', '800', '1,000'])

@@ -13,6 +13,11 @@ python3 scripts/plot_big_trees.py \
 	--p24Tree 'output/genetic_linkage/p24_phylo/prox4.0_donor-noacute_recipient-exclusivelymonogamous_RCCSdata_R001_R019_all_copies_merged_p_d_p24_focal_nn.fasta.treefile' \
 	--gp41Tree 'output/genetic_linkage/gp41_phylo/prox4.0_donor-noacute_recipient-exclusivelymonogamous_RCCSdata_R001_R019_all_copies_merged_p_d_gp41_focal_nn.fasta.treefile'
 
+# linkage x sampling time
+python3 scripts/plot_sc_to_seq.py \
+	--distDat 'output/genetic_linkage/prox4.0_donor-noacute_recipient-exclusivelymonogamous_RCCSdata_R001_R019_all_copies_merged_p_d_dist.tsv' \
+	--periodDat 'data/not_shared/prox4.0_donor-noacute_recipient-exclusivelymonogamous_RCCSdata_R001_R019_all_copies_merged_p_d.tsv'
+	
 
 # risk ratio 
 python3 scripts/plot_intra_extra_rr.py \
@@ -25,6 +30,31 @@ python3 scripts/plot_trans_risk.py \
 		--fit output/ve_constrained_sex \
 		--label ve_constrained_sex
  
+# model comparison
+python3 scripts/plot_model_comparison.py \
+	--mergedPeriodDat 'output/ve_constrained/periods.tsv' \
+	--fitDat \
+		'output/ve_constrained' \
+		'output/ve_constrained_sex' \
+		'output/ve_constrained_estC' \
+		'output/ve_artificially_constrained' \
+		'output/ve_unconstrained' \
+		'output/ve_constrained_0_1' \
+		'output/ve_constrained_39_40' \
+		'output/ve_nosaturation' \
+		'output/ve_pretreatment' \
+		'output/sigmoid_constrained' \
+	--fitDatLabels \
+		'Main_analysis' \
+		'Sex_as_predictor' \
+		'Estimated_$c$' \
+		'Artificial_genetic_constraints' \
+		'No_genetic_constraints' \
+		'Low_ART-TN_assumption' \
+		'High_ART-TN_assumption' \
+		'No_saturation_of_transmission' \
+		'Pre-treatment_participants_only' \
+		'Sigmoidal transmission'
 
 # viral loads
 # using r1-r19 data here as relevant to transmission analysis

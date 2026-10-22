@@ -4,6 +4,7 @@ import pandas as pd
 import numpy as np
 import cmdstanpy
 from cmdstanpy import CmdStanModel
+import arviz as az
 import argparse
 import seaborn as sns
 import matplotlib.pyplot as plt
@@ -57,11 +58,14 @@ def run():
 	#args.periodDat = 'data/MOCK_periods.tsv'
 	#args.label = 'MOCK'
 	#args.stan = 'stan/vl_trans.stan'
-	#args.linkedPeriods = 'output/couples_linkage_sum_simple.tsv'
-	#args.label = 'test'
+	#args.linkedPeriods = 'output/genetic_linkage/couples_linkage_sum_simple.tsv'
+	#args.label = 'test2'
 	keep_d = pd.read_csv(args.copiesDat, sep='\t')	
 	p_d = pd.read_csv(args.periodDat, sep='\t')
-	# convert columns to arrays
+
+	# input viral loads must be sorted by interview date
+
+		# convert columns to arrays
 	keep_d['prev_putative_tx'] = split_col(keep_d['prev_putative_tx'], int)
 
 	for col in ['dt', 'donor_copies']:
@@ -94,6 +98,7 @@ def run():
 		else:
 			p_d = p_d.merge(constrained, how='left', on=['study_idDonor', 'study_idRecipient'])
 
+
 	# list of unique LODs and assign index
 	LODs = {i:idx+1 for idx, i in enumerate(keep_d['lod'].drop_duplicates().sort_values().values)}
 	# we pad unobserved period viral loads with 0.1 to distinguish them
@@ -115,7 +120,7 @@ def run():
 		"q": [len(i.donor_copies_obs_idx) for idx, i in p_d.iterrows()],
 		"period_donor_v_idx": np.vstack([np.pad(i, (0, q-len(i)), constant_values=-1) for i in p_d.donor_copies_obs_idx]),
 		"period_t": np.vstack([np.pad(i, (0, q-len(i)), constant_values=-1) for i in p_d.dt]),
-		"sex": (1 + 1*(keep_d.sex.values == 'M')),
+		"ind_sex": 1 + 1*(keep_d[[j for j in ['study_id', 'ind_idx', 'sex'] if j in keep_d.columns]].drop_duplicates().sex.values == 'M'),
 		"period_y": p_d.conversion.astype(int),
 		"sample_from_posterior": 1,
 		"v_supr_min": args.vSuprMin,
@@ -124,11 +129,12 @@ def run():
 		"trans_form": {'ve': 1, 'sigmoid': 2, 'gamma': 3}[args.transForm],
 		"constrain_prob_intra_given_transmission": 1 if args.linkedPeriods else 0,
 		"N_constrained": np.where(~p_d.linked.isnull() & p_d.conversion)[0].shape[0] if args.linkedPeriods else 0,
-		"period_constrain_idx": np.where(~p_d.linked.isnull() & p_d.conversion)[0]+1 if args.linkedPeriods else [],
 		"N_constrained_linked": p_d.query('~linked.isnull() & conversion == True').linked.sum() if args.linkedPeriods else 1,
+		"period_linkage_bool": ((~p_d.linked.isnull())*p_d.conversion) if args.linkedPeriods else np.repeat(0, p_d.shape[0]),
 		"allow_saturation": args.allowSaturation,
 		"c": args.c
 		}
+
 
 	# compile model
 	m = CmdStanModel(stan_file=args.stan)
@@ -152,7 +158,7 @@ def run():
 	#iter_sampling=3000,
 	'''
 	f = m.sample(data = stan_dat, 
-		chains=4, 
+		chains=1, 
 		parallel_chains=1,
 		iter_warmup=2000,
 		iter_sampling=2000,
@@ -213,6 +219,8 @@ def run():
 	out_dir = 'output/ve_constrained_oldGOOD'
 	f = cmdstanpy.from_csv(
 			glob.glob(out_dir + '/*.csv'))
+
+	f.summary()
 	'''
 	dr = f.draws_pd()	
 	if args.transForm == 'gamma':
@@ -234,9 +242,14 @@ def run():
 		'beta_extra', 'beta_tx']
 	dr_select = dr[[i for i in select_columns if i in dr.columns]]
 	dr_select.to_csv(out_dir + '/select_draws.tsv', sep='\t', index=False)
+	# dr_select = pd.read_csv(out_dir + '/select_draws.tsv', sep='\t',)
 
-	dr[[i for i in dr.columns if 'log_prob_no_transmission' in i]].\
-		to_csv(out_dir + '/log_prob_no_transmission.tsv', sep='\t', index=False)
+	# output individual-level log likelihood
+	dr[[i for i in dr.columns if 'ind_log_likelihood[' in i]].\
+		to_csv(out_dir + '/ind_log_likelihood.tsv', sep='\t', index=False)
+	dr[[i for i in dr.columns if 'ind_log_trans_likelihood[' in i]].\
+		to_csv(out_dir + '/ind_log_trans_likelihood.tsv', sep='\t', index=False)
+
 	#### SUMMARIZE PARAMETERS ####
 	params = [
 		'lp__',
@@ -260,6 +273,19 @@ def run():
 		pivot(index='variable', columns='level_1', values='value').\
 		loc[[i for i in params if i in dr.columns],:]
 
+	# get fit statistics
+	# using arviz as we only want to calculate on select params
+	iaz = az.from_cmdstanpy(posterior=f)
+	dr_sum = pd.concat([dr_sum,
+		pd.concat([
+			az.ess(iaz, var_names=[i for i in params[1:] if i in dr.columns], method='bulk').to_dataset().to_array().to_series(),
+			az.ess(iaz, var_names=[i for i in params[1:] if i in dr.columns], method='tail').to_dataset().to_array().to_series(),
+			az.rhat(iaz, var_names=[i for i in params [1:] if i in dr.columns]).to_dataset().to_array().to_series()],
+		axis=1,
+		keys=['ess_bulk', 'ess_tail', 'r_hat'])],
+		axis=1)
+
+	# merge
 	dr_sum.to_csv(out_dir + '/sum.tsv',
 		sep='\t')
 
@@ -414,7 +440,7 @@ def run():
 	fig.savefig(f'figures/{out_dir.split('/')[1]}_vl_trans_rate.pdf')
 	fig.savefig(f'figures/{out_dir.split('/')[1]}_vl_trans_rate.png')
 	plt.close()
-	
+
 	if 'pred' in args.stan:
 		v = np.linspace(0,7,100)
 		r1 = pd.DataFrame(np.quantile(
