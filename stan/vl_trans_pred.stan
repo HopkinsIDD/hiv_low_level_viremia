@@ -219,7 +219,7 @@ data {
   int<lower=1, upper=2> trans_vl; // whether to use all proximal viral loads (1) or just pre-treatment proximal viral loads (2)
   int<lower=0, upper=1> constrain_prob_intra_given_transmission; // whether to constrain probability of intra couple given transmission
   int<lower=0> N_constrained; // how many transmission events to constrain
-  real N_constrained_linked; // of those couples with linkage how many are linked
+  int N_constrained_linked; // of those couples with linkage how many are linked
   array[P] int<lower=0, upper=1> period_linkage_bool; // periods to use for constraint
   int<lower=1, upper=3> trans_form; // functional form of the VL v. transmission risk relationship. 1: Virion-establishment, 2: Hill
   int<lower=0, upper=1> allow_saturation; // whether to all saturation of transmission risk (only used when trans_form = 1)
@@ -1122,8 +1122,7 @@ model {
 
   beta_tx ~ normal(0, 0.01);
   if (constrain_prob_intra_given_transmission == 1){
-    // Wiki: expected value of the posterior distribution over p, namely Beta(s+1, n−s+1)
-    (cum_prob_intra_given_trans/N_constrained) ~ beta(N_constrained_linked_plus_one, N_constrained_unlinked_plus_one);
+    N_constrained_linked ~ binomial(N_constrained, cum_prob_intra_given_trans / N_constrained);
   }else{
     beta_extra ~ normal(0, 0.01);
   }
