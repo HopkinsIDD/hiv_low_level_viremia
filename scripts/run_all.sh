@@ -90,7 +90,7 @@ python3 scripts/calc_stats.py \
 	--fitCompare output/transmission_model_selection.tsv \
 	--sampledRiskDat output/simulated_trajectory_risk.tsv \
 	--fixedRiskDat output/fixed_simulated_trajectory_risk_sum.tsv \
-	--sampledReboundRate output/est_rebound/RCCSdata_R001_R020_tx_vl_pairs_uniq_llv_mcmc_50_all.tsv \
+	--sampledReboundRate output/est_rebound/RCCSdata_R001_R020_tx_vl_pairs_uniq_llv_mcmc_50_all.tsv
 
 
 /Applications/datatooltk/bin/datatooltk --csv output/statistics.csv --output output/statistics.dbtex --csv-encoding UTF-8

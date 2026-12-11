@@ -44,7 +44,7 @@ def run():
 	vl_labels = [f'{int(10**k):,}' if 10**k < 1000000 else f'{int(10**k/1000000)}M'for k in vl_ticks]
 
 	#config = {i['var']: i.value for idx, i in pd.read_csv('config/config.tsv', sep='\t').iterrows()}
-	fig, ax = plt.subplots(constrained_layout=True)
+	fig, ax = plt.subplots(figsize=(3.8, 3), constrained_layout=True)
 	v_range = rr_sum.v.max() - rr_sum.v.min()
 	ax.grid(axis='both', color='#eaeaea', zorder=1)
 	ax.fill_between(

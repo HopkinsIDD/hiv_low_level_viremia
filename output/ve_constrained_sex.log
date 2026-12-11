@@ -3,108 +3,108 @@ Fitting VL model to 9633 pre-treatment viral load measurements taken from 7105 i
 Fitting transmission rate model to 111 seroconversions accumulated over 1701.9192334017796 couple-years of follow-up during 1217 coupling periods among 650 couples
 Using the proximal model for the relationship between viral load and transmission rate
 Assuming that viral load measurements are valid for a 4 year window around the observed date
-15:20:30 - cmdstanpy - INFO - compiling stan file /Users/michael/Dropbox/hiv_low_level_viremia/hiv_low_level_viremia_clean/stan/vl_trans_pred.stan to exe file /Users/michael/Dropbox/hiv_low_level_viremia/hiv_low_level_viremia_clean/stan/vl_trans_pred
-15:21:02 - cmdstanpy - INFO - compiled model executable: /Users/michael/Dropbox/hiv_low_level_viremia/hiv_low_level_viremia_clean/stan/vl_trans_pred
-15:21:02 - cmdstanpy - INFO - Chain [1] start processing
-15:21:02 - cmdstanpy - INFO - Chain [2] start processing
-15:21:02 - cmdstanpy - INFO - Chain [3] start processing
-15:21:02 - cmdstanpy - INFO - Chain [4] start processing
+02:27:25 - cmdstanpy - INFO - compiling stan file /Users/michael/Dropbox/hiv_low_level_viremia/hiv_low_level_viremia_clean/stan/vl_trans_pred.stan to exe file /Users/michael/Dropbox/hiv_low_level_viremia/hiv_low_level_viremia_clean/stan/vl_trans_pred
+02:27:48 - cmdstanpy - INFO - compiled model executable: /Users/michael/Dropbox/hiv_low_level_viremia/hiv_low_level_viremia_clean/stan/vl_trans_pred
+02:27:49 - cmdstanpy - INFO - Chain [1] start processing
+02:27:49 - cmdstanpy - INFO - Chain [2] start processing
+02:27:49 - cmdstanpy - INFO - Chain [3] start processing
+02:27:49 - cmdstanpy - INFO - Chain [4] start processing
 Chain [1] method = sample (Default)
-Chain [2] method = sample (Default)Chain [1] sample
-
-Chain [2] sampleChain [1] num_samples = 2500
-
+Chain [1] sample
+Chain [2] method = sample (Default)
+Chain [1] num_samples = 2500
+Chain [2] sample
 Chain [1] num_warmup = 2500
-Chain [2] num_samples = 2500Chain [1] save_warmup = false (Default)
-
+Chain [1] save_warmup = false (Default)Chain [2] num_samples = 2500
+Chain [2] num_warmup = 2500
 Chain [1] thin = 1 (Default)
+
 Chain [1] adapt
+Chain [2] save_warmup = false (Default)
 Chain [1] engaged = true (Default)
-Chain [2] num_warmup = 2500Chain [1] gamma = 0.05 (Default)
+Chain [2] thin = 1 (Default)
+Chain [1] gamma = 0.05 (Default)Chain [2] adapt
 
 Chain [1] delta = 0.8 (Default)
-Chain [2] save_warmup = false (Default)
+Chain [2] engaged = true (Default)
 Chain [1] kappa = 0.75 (Default)
-Chain [2] thin = 1 (Default)
 Chain [1] t0 = 10 (Default)
-Chain [2] adapt
-Chain [1] init_buffer = 75 (Default)
-Chain [2] engaged = true (Default)Chain [1] term_buffer = 50 (Default)
-
-Chain [1] window = 25 (Default)
-Chain [2] gamma = 0.05 (Default)Chain [1] save_metric = false (Default)
-Chain [1] algorithm = hmc (Default)
-Chain [1] hmc
-Chain [1] engine = nuts (Default)
-
-Chain [1] nuts
+Chain [2] gamma = 0.05 (Default)
 Chain [2] delta = 0.8 (Default)
+Chain [1] init_buffer = 75 (Default)
 Chain [2] kappa = 0.75 (Default)
-Chain [1] max_depth = 10 (Default)
-Chain [2] t0 = 10 (Default)
+Chain [1] term_buffer = 50 (Default)
+Chain [1] window = 25 (Default)Chain [2] t0 = 10 (Default)
+Chain [1] save_metric = false (Default)
+
+Chain [1] algorithm = hmc (Default)
 Chain [2] init_buffer = 75 (Default)
 Chain [2] term_buffer = 50 (Default)
+Chain [1] hmc
 Chain [2] window = 25 (Default)
+Chain [1] engine = nuts (Default)
 Chain [2] save_metric = false (Default)
+Chain [1] nuts
 Chain [2] algorithm = hmc (Default)
-Chain [2] hmcChain [1] metric = diag_e (Default)
-
-Chain [1] metric_file =  (Default)
+Chain [1] max_depth = 10 (Default)
+Chain [2] hmc
+Chain [1] metric = diag_e (Default)
 Chain [2] engine = nuts (Default)
+Chain [1] metric_file =  (Default)
+Chain [2] nuts
 Chain [1] stepsize = 1 (Default)
-Chain [2] nutsChain [1] stepsize_jitter = 0 (Default)
-
-Chain [2] max_depth = 10 (Default)Chain [1] num_chains = 1 (Default)
+Chain [2] max_depth = 10 (Default)
+Chain [1] stepsize_jitter = 0 (Default)
+Chain [2] metric = diag_e (Default)
+Chain [1] num_chains = 1 (Default)Chain [2] metric_file =  (Default)
 
 Chain [1] id = 1 (Default)
-Chain [2] metric = diag_e (Default)
-Chain [1] data
-Chain [2] metric_file =  (Default)Chain [1] file = /var/folders/ng/kyfdmtj54bbc_0vg2nh3lthr0000gn/T/tmpc3eg_h0s/s0mhidaa.json
+Chain [2] stepsize = 1 (Default)
+Chain [1] dataChain [2] stepsize_jitter = 0 (Default)
 
-Chain [1] init = /var/folders/ng/kyfdmtj54bbc_0vg2nh3lthr0000gn/T/tmpc3eg_h0s/eh6ow5i3.jsonChain [2] stepsize = 1 (Default)
-
-Chain [2] stepsize_jitter = 0 (Default)
 Chain [2] num_chains = 1 (Default)
+Chain [1] file = /var/folders/ng/kyfdmtj54bbc_0vg2nh3lthr0000gn/T/tmp6s8fks82/0u4_zi86.json
 Chain [2] id = 2
-Chain [1] randomChain [2] data
-
-Chain [2] file = /var/folders/ng/kyfdmtj54bbc_0vg2nh3lthr0000gn/T/tmpc3eg_h0s/s0mhidaa.json
-Chain [1] seed = 16591
-Chain [1] output
-Chain [1] file = /Users/michael/Dropbox/hiv_low_level_viremia/hiv_low_level_viremia_clean/output/ve_constrained_sex/vl_trans_pred-20261013152102_1.csv
-Chain [1] diagnostic_file =  (Default)Chain [2] init = /var/folders/ng/kyfdmtj54bbc_0vg2nh3lthr0000gn/T/tmpc3eg_h0s/eh6ow5i3.json
+Chain [1] init = /var/folders/ng/kyfdmtj54bbc_0vg2nh3lthr0000gn/T/tmp6s8fks82/dzuxwgl0.json
+Chain [2] data
+Chain [1] random
+Chain [2] file = /var/folders/ng/kyfdmtj54bbc_0vg2nh3lthr0000gn/T/tmp6s8fks82/0u4_zi86.json
+Chain [1] seed = 86488Chain [2] init = /var/folders/ng/kyfdmtj54bbc_0vg2nh3lthr0000gn/T/tmp6s8fks82/dzuxwgl0.json
 
 Chain [2] random
-Chain [1] refresh = 100 (Default)Chain [2] seed = 16591
-Chain [2] output
-Chain [2] file = /Users/michael/Dropbox/hiv_low_level_viremia/hiv_low_level_viremia_clean/output/ve_constrained_sex/vl_trans_pred-20261013152102_2.csv
 Chain [3] method = sample (Default)
-Chain [1] sig_figs = 8 (Default)
+Chain [2] seed = 86488Chain [1] output
 Chain [3] sample
 
-Chain [1] profile_file = profile.csv (Default)
-Chain [3] num_samples = 2500
-Chain [2] diagnostic_file =  (Default)
-Chain [1] save_cmdstan_config = false (Default)
+Chain [2] outputChain [1] file = /Users/michael/Dropbox/hiv_low_level_viremia/hiv_low_level_viremia_clean/output/ve_constrained_sex/vl_trans_pred-20261208022749_1.csvChain [3] num_samples = 2500
+
+
 Chain [3] num_warmup = 2500
-Chain [1] num_threads = 1 (Default)Chain [2] refresh = 100 (Default)
+Chain [1] diagnostic_file =  (Default)Chain [2] file = /Users/michael/Dropbox/hiv_low_level_viremia/hiv_low_level_viremia_clean/output/ve_constrained_sex/vl_trans_pred-20261208022749_2.csv
+Chain [3] save_warmup = false (Default)Chain [2] diagnostic_file =  (Default)
 
-Chain [3] save_warmup = false (Default)Chain [2] sig_figs = 8 (Default)Chain [1] 
+
+Chain [2] refresh = 100 (Default)Chain [3] thin = 1 (Default)
+Chain [1] refresh = 100 (Default)
+Chain [3] adaptChain [2] sig_figs = 8 (Default)
 
 
-Chain [3] thin = 1 (Default)
 Chain [2] profile_file = profile.csv (Default)
-Chain [3] adapt
-Chain [2] save_cmdstan_config = false (Default)Chain [3] engaged = true (Default)
+Chain [3] engaged = true (Default)Chain [1] sig_figs = 8 (Default)
 
-Chain [3] gamma = 0.05 (Default)
-Chain [2] num_threads = 1 (Default)Chain [3] delta = 0.8 (Default)
-Chain [2] 
+Chain [2] save_cmdstan_config = false (Default)Chain [3] gamma = 0.05 (Default)
+Chain [1] profile_file = profile.csv (Default)
+Chain [3] delta = 0.8 (Default)
+Chain [2] num_threads = 1 (Default)Chain [3] kappa = 0.75 (Default)
 
-Chain [3] kappa = 0.75 (Default)
+
 Chain [3] t0 = 10 (Default)
+Chain [2] 
+Chain [1] save_cmdstan_config = false (Default)
 Chain [3] init_buffer = 75 (Default)
+Chain [1] num_threads = 1 (Default)
 Chain [3] term_buffer = 50 (Default)
+Chain [1] 
 Chain [3] window = 25 (Default)
 Chain [3] save_metric = false (Default)
 Chain [3] algorithm = hmc (Default)
@@ -119,12 +119,12 @@ Chain [3] stepsize_jitter = 0 (Default)
 Chain [3] num_chains = 1 (Default)
 Chain [3] id = 3
 Chain [3] data
-Chain [3] file = /var/folders/ng/kyfdmtj54bbc_0vg2nh3lthr0000gn/T/tmpc3eg_h0s/s0mhidaa.json
-Chain [3] init = /var/folders/ng/kyfdmtj54bbc_0vg2nh3lthr0000gn/T/tmpc3eg_h0s/eh6ow5i3.json
+Chain [3] file = /var/folders/ng/kyfdmtj54bbc_0vg2nh3lthr0000gn/T/tmp6s8fks82/0u4_zi86.json
+Chain [3] init = /var/folders/ng/kyfdmtj54bbc_0vg2nh3lthr0000gn/T/tmp6s8fks82/dzuxwgl0.json
 Chain [3] random
-Chain [3] seed = 16591
+Chain [3] seed = 86488
 Chain [3] output
-Chain [3] file = /Users/michael/Dropbox/hiv_low_level_viremia/hiv_low_level_viremia_clean/output/ve_constrained_sex/vl_trans_pred-20261013152102_3.csv
+Chain [3] file = /Users/michael/Dropbox/hiv_low_level_viremia/hiv_low_level_viremia_clean/output/ve_constrained_sex/vl_trans_pred-20261208022749_3.csv
 Chain [3] diagnostic_file =  (Default)
 Chain [3] refresh = 100 (Default)
 Chain [3] sig_figs = 8 (Default)
@@ -160,12 +160,12 @@ Chain [4] stepsize_jitter = 0 (Default)
 Chain [4] num_chains = 1 (Default)
 Chain [4] id = 4
 Chain [4] data
-Chain [4] file = /var/folders/ng/kyfdmtj54bbc_0vg2nh3lthr0000gn/T/tmpc3eg_h0s/s0mhidaa.json
-Chain [4] init = /var/folders/ng/kyfdmtj54bbc_0vg2nh3lthr0000gn/T/tmpc3eg_h0s/eh6ow5i3.json
+Chain [4] file = /var/folders/ng/kyfdmtj54bbc_0vg2nh3lthr0000gn/T/tmp6s8fks82/0u4_zi86.json
+Chain [4] init = /var/folders/ng/kyfdmtj54bbc_0vg2nh3lthr0000gn/T/tmp6s8fks82/dzuxwgl0.json
 Chain [4] random
-Chain [4] seed = 16591
+Chain [4] seed = 86488
 Chain [4] output
-Chain [4] file = /Users/michael/Dropbox/hiv_low_level_viremia/hiv_low_level_viremia_clean/output/ve_constrained_sex/vl_trans_pred-20261013152102_4.csv
+Chain [4] file = /Users/michael/Dropbox/hiv_low_level_viremia/hiv_low_level_viremia_clean/output/ve_constrained_sex/vl_trans_pred-20261208022749_4.csv
 Chain [4] diagnostic_file =  (Default)
 Chain [4] refresh = 100 (Default)
 Chain [4] sig_figs = 8 (Default)
@@ -173,30 +173,35 @@ Chain [4] profile_file = profile.csv (Default)
 Chain [4] save_cmdstan_config = false (Default)
 Chain [4] num_threads = 1 (Default)
 Chain [4] 
+Chain [1] 
+Chain [1] Gradient evaluation took 0.014627 seconds
+Chain [1] 1000 transitions using 10 leapfrog steps per transition would take 146.27 seconds.
+Chain [1] Adjust your expectations accordingly!
+Chain [1] 
+Chain [1] 
 Chain [2] 
-Chain [2] Gradient evaluation took 0.023739 seconds
-Chain [2] 1000 transitions using 10 leapfrog steps per transition would take 237.39 seconds.
+Chain [2] Gradient evaluation took 0.015121 seconds
+Chain [2] 1000 transitions using 10 leapfrog steps per transition would take 151.21 seconds.
 Chain [2] Adjust your expectations accordingly!
 Chain [2] 
 Chain [2] 
 Chain [3] 
-Chain [3] Gradient evaluation took 0.024135 seconds
-Chain [3] 1000 transitions using 10 leapfrog steps per transition would take 241.35 seconds.
+Chain [3] Gradient evaluation took 0.01566 seconds
+Chain [3] 1000 transitions using 10 leapfrog steps per transition would take 156.6 seconds.
 Chain [3] Adjust your expectations accordingly!
 Chain [3] 
 Chain [3] 
-Chain [1] 
-Chain [1] Gradient evaluation took 0.0228 seconds
-Chain [1] 1000 transitions using 10 leapfrog steps per transition would take 228 seconds.
-Chain [1] Adjust your expectations accordingly!
-Chain [1] 
-Chain [1] 
 Chain [4] 
-Chain [4] Gradient evaluation took 0.023334 seconds
-Chain [4] 1000 transitions using 10 leapfrog steps per transition would take 233.34 seconds.
+Chain [4] Gradient evaluation took 0.015257 seconds
+Chain [4] 1000 transitions using 10 leapfrog steps per transition would take 152.57 seconds.
 Chain [4] Adjust your expectations accordingly!
 Chain [4] 
 Chain [4] 
+Chain [1] Informational Message: The current Metropolis proposal is about to be rejected because of the following issue:
+Chain [1] Exception: normal_lpdf: Scale parameter is 0, but must be positive! (in 'vl_trans_pred.stan', line 872, column 4 to line 874, column 111)
+Chain [1] If this warning occurs sporadically, such as for highly constrained variable types like covariance matrices, then the sampler is fine,
+Chain [1] but if this warning occurs often then your model may be either severely ill-conditioned or misspecified.
+Chain [1] 
 Chain [2] Informational Message: The current Metropolis proposal is about to be rejected because of the following issue:
 Chain [2] Exception: normal_lpdf: Scale parameter is 0, but must be positive! (in 'vl_trans_pred.stan', line 872, column 4 to line 874, column 111)
 Chain [2] If this warning occurs sporadically, such as for highly constrained variable types like covariance matrices, then the sampler is fine,
@@ -207,11 +212,6 @@ Chain [3] Exception: normal_lpdf: Scale parameter is 0, but must be positive! (i
 Chain [3] If this warning occurs sporadically, such as for highly constrained variable types like covariance matrices, then the sampler is fine,
 Chain [3] but if this warning occurs often then your model may be either severely ill-conditioned or misspecified.
 Chain [3] 
-Chain [1] Informational Message: The current Metropolis proposal is about to be rejected because of the following issue:
-Chain [1] Exception: normal_lpdf: Scale parameter is 0, but must be positive! (in 'vl_trans_pred.stan', line 872, column 4 to line 874, column 111)
-Chain [1] If this warning occurs sporadically, such as for highly constrained variable types like covariance matrices, then the sampler is fine,
-Chain [1] but if this warning occurs often then your model may be either severely ill-conditioned or misspecified.
-Chain [1] 
 Chain [4] Informational Message: The current Metropolis proposal is about to be rejected because of the following issue:
 Chain [4] Exception: normal_lpdf: Scale parameter is 0, but must be positive! (in 'vl_trans_pred.stan', line 872, column 4 to line 874, column 111)
 Chain [4] If this warning occurs sporadically, such as for highly constrained variable types like covariance matrices, then the sampler is fine,
@@ -222,50 +222,70 @@ Chain [2] Exception: normal_lpdf: Scale parameter is 0, but must be positive! (i
 Chain [2] If this warning occurs sporadically, such as for highly constrained variable types like covariance matrices, then the sampler is fine,
 Chain [2] but if this warning occurs often then your model may be either severely ill-conditioned or misspecified.
 Chain [2] 
-Chain [3] Informational Message: The current Metropolis proposal is about to be rejected because of the following issue:
-Chain [3] Exception: normal_lpdf: Scale parameter is 0, but must be positive! (in 'vl_trans_pred.stan', line 872, column 4 to line 874, column 111)
-Chain [3] If this warning occurs sporadically, such as for highly constrained variable types like covariance matrices, then the sampler is fine,
-Chain [3] but if this warning occurs often then your model may be either severely ill-conditioned or misspecified.
-Chain [3] 
 Chain [1] Informational Message: The current Metropolis proposal is about to be rejected because of the following issue:
 Chain [1] Exception: normal_lpdf: Scale parameter is 0, but must be positive! (in 'vl_trans_pred.stan', line 872, column 4 to line 874, column 111)
 Chain [1] If this warning occurs sporadically, such as for highly constrained variable types like covariance matrices, then the sampler is fine,
 Chain [1] but if this warning occurs often then your model may be either severely ill-conditioned or misspecified.
 Chain [1] 
+Chain [3] Informational Message: The current Metropolis proposal is about to be rejected because of the following issue:
+Chain [3] Exception: normal_lpdf: Scale parameter is 0, but must be positive! (in 'vl_trans_pred.stan', line 872, column 4 to line 874, column 111)
+Chain [3] If this warning occurs sporadically, such as for highly constrained variable types like covariance matrices, then the sampler is fine,
+Chain [3] but if this warning occurs often then your model may be either severely ill-conditioned or misspecified.
+Chain [3] 
 Chain [4] Informational Message: The current Metropolis proposal is about to be rejected because of the following issue:
 Chain [4] Exception: normal_lpdf: Scale parameter is 0, but must be positive! (in 'vl_trans_pred.stan', line 872, column 4 to line 874, column 111)
 Chain [4] If this warning occurs sporadically, such as for highly constrained variable types like covariance matrices, then the sampler is fine,
 Chain [4] but if this warning occurs often then your model may be either severely ill-conditioned or misspecified.
 Chain [4] 
 Chain [2] Informational Message: The current Metropolis proposal is about to be rejected because of the following issue:
-Chain [2] Exception: beta_lpdf: Random variable is nan, but must be in the interval [0, 1] (in 'vl_trans_pred.stan', line 1126, column 4 to column 118)
+Chain [2] Exception: binomial_lpmf: Probability parameter is nan, but must be in the interval [0, 1] (in 'vl_trans_pred.stan', line 1125, column 4 to column 95)
 Chain [2] If this warning occurs sporadically, such as for highly constrained variable types like covariance matrices, then the sampler is fine,
 Chain [2] but if this warning occurs often then your model may be either severely ill-conditioned or misspecified.
 Chain [2] 
-Chain [3] Informational Message: The current Metropolis proposal is about to be rejected because of the following issue:
-Chain [3] Exception: beta_lpdf: Random variable is nan, but must be in the interval [0, 1] (in 'vl_trans_pred.stan', line 1126, column 4 to column 118)
-Chain [3] If this warning occurs sporadically, such as for highly constrained variable types like covariance matrices, then the sampler is fine,
-Chain [3] but if this warning occurs often then your model may be either severely ill-conditioned or misspecified.
-Chain [3] 
 Chain [1] Informational Message: The current Metropolis proposal is about to be rejected because of the following issue:
-Chain [1] Exception: beta_lpdf: Random variable is nan, but must be in the interval [0, 1] (in 'vl_trans_pred.stan', line 1126, column 4 to column 118)
+Chain [1] Exception: binomial_lpmf: Probability parameter is nan, but must be in the interval [0, 1] (in 'vl_trans_pred.stan', line 1125, column 4 to column 95)
 Chain [1] If this warning occurs sporadically, such as for highly constrained variable types like covariance matrices, then the sampler is fine,
 Chain [1] but if this warning occurs often then your model may be either severely ill-conditioned or misspecified.
 Chain [1] 
+Chain [3] Informational Message: The current Metropolis proposal is about to be rejected because of the following issue:
+Chain [3] Exception: binomial_lpmf: Probability parameter is nan, but must be in the interval [0, 1] (in 'vl_trans_pred.stan', line 1125, column 4 to column 95)
+Chain [3] If this warning occurs sporadically, such as for highly constrained variable types like covariance matrices, then the sampler is fine,
+Chain [3] but if this warning occurs often then your model may be either severely ill-conditioned or misspecified.
+Chain [3] 
 Chain [4] Informational Message: The current Metropolis proposal is about to be rejected because of the following issue:
-Chain [4] Exception: beta_lpdf: Random variable is nan, but must be in the interval [0, 1] (in 'vl_trans_pred.stan', line 1126, column 4 to column 118)
+Chain [4] Exception: binomial_lpmf: Probability parameter is nan, but must be in the interval [0, 1] (in 'vl_trans_pred.stan', line 1125, column 4 to column 95)
 Chain [4] If this warning occurs sporadically, such as for highly constrained variable types like covariance matrices, then the sampler is fine,
 Chain [4] but if this warning occurs often then your model may be either severely ill-conditioned or misspecified.
 Chain [4] 
-Chain [2] Iteration:    1 / 5000 [  0%]  (Warmup)
 Chain [3] Iteration:    1 / 5000 [  0%]  (Warmup)
-Chain [1] Iteration:    1 / 5000 [  0%]  (Warmup)
+Chain [2] Iteration:    1 / 5000 [  0%]  (Warmup)
 Chain [4] Iteration:    1 / 5000 [  0%]  (Warmup)
+Chain [1] Iteration:    1 / 5000 [  0%]  (Warmup)
+Chain [1] Informational Message: The current Metropolis proposal is about to be rejected because of the following issue:
+Chain [1] Exception: normal_lpdf: Location parameter is inf, but must be finite! (in 'vl_trans_pred.stan', line 872, column 4 to line 874, column 111)
+Chain [1] If this warning occurs sporadically, such as for highly constrained variable types like covariance matrices, then the sampler is fine,
+Chain [1] but if this warning occurs often then your model may be either severely ill-conditioned or misspecified.
+Chain [1] 
+Chain [2] Informational Message: The current Metropolis proposal is about to be rejected because of the following issue:
+Chain [2] Exception: Exception: normal_lcdf: Scale parameter is 0, but must be positive! (in 'vl_trans_pred.stan', line 42, column 4 to column 52) (in 'vl_trans_pred.stan', line 617, column 2 to line 618, column 106)
+Chain [2] If this warning occurs sporadically, such as for highly constrained variable types like covariance matrices, then the sampler is fine,
+Chain [2] but if this warning occurs often then your model may be either severely ill-conditioned or misspecified.
+Chain [2] 
 Chain [3] Informational Message: The current Metropolis proposal is about to be rejected because of the following issue:
-Chain [3] Exception: normal_lpdf: Location parameter is inf, but must be finite! (in 'vl_trans_pred.stan', line 872, column 4 to line 874, column 111)
+Chain [3] Exception: lognormal_lcdf: Scale parameter is inf, but must be positive finite! (in 'vl_trans_pred.stan', line 747, column 6 to line 750, column 72)
 Chain [3] If this warning occurs sporadically, such as for highly constrained variable types like covariance matrices, then the sampler is fine,
 Chain [3] but if this warning occurs often then your model may be either severely ill-conditioned or misspecified.
 Chain [3] 
+Chain [1] Informational Message: The current Metropolis proposal is about to be rejected because of the following issue:
+Chain [1] Exception: normal_lpdf: Location parameter is inf, but must be finite! (in 'vl_trans_pred.stan', line 872, column 4 to line 874, column 111)
+Chain [1] If this warning occurs sporadically, such as for highly constrained variable types like covariance matrices, then the sampler is fine,
+Chain [1] but if this warning occurs often then your model may be either severely ill-conditioned or misspecified.
+Chain [1] 
+Chain [4] Informational Message: The current Metropolis proposal is about to be rejected because of the following issue:
+Chain [4] Exception: Exception: normal_lcdf: Scale parameter is 0, but must be positive! (in 'vl_trans_pred.stan', line 42, column 4 to column 52) (in 'vl_trans_pred.stan', line 619, column 2 to line 620, column 112)
+Chain [4] If this warning occurs sporadically, such as for highly constrained variable types like covariance matrices, then the sampler is fine,
+Chain [4] but if this warning occurs often then your model may be either severely ill-conditioned or misspecified.
+Chain [4] 
 Chain [2] Informational Message: The current Metropolis proposal is about to be rejected because of the following issue:
 Chain [2] Exception: normal_lpdf: Location parameter is inf, but must be finite! (in 'vl_trans_pred.stan', line 872, column 4 to line 874, column 111)
 Chain [2] If this warning occurs sporadically, such as for highly constrained variable types like covariance matrices, then the sampler is fine,
@@ -281,299 +301,279 @@ Chain [4] Exception: normal_lpdf: Location parameter is inf, but must be finite!
 Chain [4] If this warning occurs sporadically, such as for highly constrained variable types like covariance matrices, then the sampler is fine,
 Chain [4] but if this warning occurs often then your model may be either severely ill-conditioned or misspecified.
 Chain [4] 
-Chain [2] Informational Message: The current Metropolis proposal is about to be rejected because of the following issue:
-Chain [2] Exception: normal_lpdf: Location parameter is inf, but must be finite! (in 'vl_trans_pred.stan', line 872, column 4 to line 874, column 111)
-Chain [2] If this warning occurs sporadically, such as for highly constrained variable types like covariance matrices, then the sampler is fine,
-Chain [2] but if this warning occurs often then your model may be either severely ill-conditioned or misspecified.
-Chain [2] 
-Chain [4] Informational Message: The current Metropolis proposal is about to be rejected because of the following issue:
-Chain [4] Exception: normal_lpdf: Location parameter is inf, but must be finite! (in 'vl_trans_pred.stan', line 872, column 4 to line 874, column 111)
-Chain [4] If this warning occurs sporadically, such as for highly constrained variable types like covariance matrices, then the sampler is fine,
-Chain [4] but if this warning occurs often then your model may be either severely ill-conditioned or misspecified.
-Chain [4] 
-Chain [1] Informational Message: The current Metropolis proposal is about to be rejected because of the following issue:
-Chain [1] Exception: normal_lpdf: Location parameter is inf, but must be finite! (in 'vl_trans_pred.stan', line 872, column 4 to line 874, column 111)
-Chain [1] If this warning occurs sporadically, such as for highly constrained variable types like covariance matrices, then the sampler is fine,
-Chain [1] but if this warning occurs often then your model may be either severely ill-conditioned or misspecified.
-Chain [1] 
-Chain [1] Informational Message: The current Metropolis proposal is about to be rejected because of the following issue:
-Chain [1] Exception: normal_lpdf: Location parameter is inf, but must be finite! (in 'vl_trans_pred.stan', line 872, column 4 to line 874, column 111)
-Chain [1] If this warning occurs sporadically, such as for highly constrained variable types like covariance matrices, then the sampler is fine,
-Chain [1] but if this warning occurs often then your model may be either severely ill-conditioned or misspecified.
-Chain [1] 
-Chain [4] Iteration:  100 / 5000 [  2%]  (Warmup)
 Chain [3] Iteration:  100 / 5000 [  2%]  (Warmup)
-Chain [2] Iteration:  100 / 5000 [  2%]  (Warmup)
 Chain [1] Iteration:  100 / 5000 [  2%]  (Warmup)
-Chain [4] Iteration:  200 / 5000 [  4%]  (Warmup)
+Chain [4] Iteration:  100 / 5000 [  2%]  (Warmup)
+Chain [2] Iteration:  100 / 5000 [  2%]  (Warmup)
 Chain [3] Iteration:  200 / 5000 [  4%]  (Warmup)
-Chain [2] Iteration:  200 / 5000 [  4%]  (Warmup)
 Chain [1] Iteration:  200 / 5000 [  4%]  (Warmup)
-Chain [4] Iteration:  300 / 5000 [  6%]  (Warmup)
-Chain [2] Iteration:  300 / 5000 [  6%]  (Warmup)
+Chain [2] Iteration:  200 / 5000 [  4%]  (Warmup)
+Chain [4] Iteration:  200 / 5000 [  4%]  (Warmup)
 Chain [3] Iteration:  300 / 5000 [  6%]  (Warmup)
 Chain [1] Iteration:  300 / 5000 [  6%]  (Warmup)
-Chain [4] Iteration:  400 / 5000 [  8%]  (Warmup)
-Chain [2] Iteration:  400 / 5000 [  8%]  (Warmup)
+Chain [4] Iteration:  300 / 5000 [  6%]  (Warmup)
+Chain [2] Iteration:  300 / 5000 [  6%]  (Warmup)
 Chain [3] Iteration:  400 / 5000 [  8%]  (Warmup)
 Chain [1] Iteration:  400 / 5000 [  8%]  (Warmup)
-Chain [2] Iteration:  500 / 5000 [ 10%]  (Warmup)
-Chain [4] Iteration:  500 / 5000 [ 10%]  (Warmup)
+Chain [4] Iteration:  400 / 5000 [  8%]  (Warmup)
+Chain [2] Iteration:  400 / 5000 [  8%]  (Warmup)
 Chain [3] Iteration:  500 / 5000 [ 10%]  (Warmup)
-Chain [4] Iteration:  600 / 5000 [ 12%]  (Warmup)
-Chain [3] Iteration:  600 / 5000 [ 12%]  (Warmup)
-Chain [2] Iteration:  600 / 5000 [ 12%]  (Warmup)
 Chain [1] Iteration:  500 / 5000 [ 10%]  (Warmup)
+Chain [4] Iteration:  500 / 5000 [ 10%]  (Warmup)
+Chain [2] Iteration:  500 / 5000 [ 10%]  (Warmup)
+Chain [3] Iteration:  600 / 5000 [ 12%]  (Warmup)
+Chain [1] Iteration:  600 / 5000 [ 12%]  (Warmup)
+Chain [4] Iteration:  600 / 5000 [ 12%]  (Warmup)
+Chain [2] Iteration:  600 / 5000 [ 12%]  (Warmup)
 Chain [3] Iteration:  700 / 5000 [ 14%]  (Warmup)
 Chain [4] Iteration:  700 / 5000 [ 14%]  (Warmup)
-Chain [2] Iteration:  700 / 5000 [ 14%]  (Warmup)
-Chain [1] Iteration:  600 / 5000 [ 12%]  (Warmup)
-Chain [4] Iteration:  800 / 5000 [ 16%]  (Warmup)
-Chain [2] Iteration:  800 / 5000 [ 16%]  (Warmup)
-Chain [3] Iteration:  800 / 5000 [ 16%]  (Warmup)
 Chain [1] Iteration:  700 / 5000 [ 14%]  (Warmup)
-Chain [2] Iteration:  900 / 5000 [ 18%]  (Warmup)
-Chain [4] Iteration:  900 / 5000 [ 18%]  (Warmup)
-Chain [3] Iteration:  900 / 5000 [ 18%]  (Warmup)
+Chain [2] Iteration:  700 / 5000 [ 14%]  (Warmup)
+Chain [3] Iteration:  800 / 5000 [ 16%]  (Warmup)
+Chain [4] Iteration:  800 / 5000 [ 16%]  (Warmup)
 Chain [1] Iteration:  800 / 5000 [ 16%]  (Warmup)
-Chain [2] Iteration: 1000 / 5000 [ 20%]  (Warmup)
-Chain [4] Iteration: 1000 / 5000 [ 20%]  (Warmup)
-Chain [3] Iteration: 1000 / 5000 [ 20%]  (Warmup)
+Chain [2] Iteration:  800 / 5000 [ 16%]  (Warmup)
+Chain [3] Iteration:  900 / 5000 [ 18%]  (Warmup)
+Chain [4] Iteration:  900 / 5000 [ 18%]  (Warmup)
 Chain [1] Iteration:  900 / 5000 [ 18%]  (Warmup)
-Chain [2] Iteration: 1100 / 5000 [ 22%]  (Warmup)
-Chain [4] Iteration: 1100 / 5000 [ 22%]  (Warmup)
-Chain [3] Iteration: 1100 / 5000 [ 22%]  (Warmup)
+Chain [2] Iteration:  900 / 5000 [ 18%]  (Warmup)
+Chain [3] Iteration: 1000 / 5000 [ 20%]  (Warmup)
+Chain [4] Iteration: 1000 / 5000 [ 20%]  (Warmup)
 Chain [1] Iteration: 1000 / 5000 [ 20%]  (Warmup)
-Chain [4] Iteration: 1200 / 5000 [ 24%]  (Warmup)
-Chain [3] Iteration: 1200 / 5000 [ 24%]  (Warmup)
-Chain [2] Iteration: 1200 / 5000 [ 24%]  (Warmup)
+Chain [2] Iteration: 1000 / 5000 [ 20%]  (Warmup)
+Chain [3] Iteration: 1100 / 5000 [ 22%]  (Warmup)
+Chain [4] Iteration: 1100 / 5000 [ 22%]  (Warmup)
 Chain [1] Iteration: 1100 / 5000 [ 22%]  (Warmup)
-Chain [4] Iteration: 1300 / 5000 [ 26%]  (Warmup)
-Chain [3] Iteration: 1300 / 5000 [ 26%]  (Warmup)
-Chain [2] Iteration: 1300 / 5000 [ 26%]  (Warmup)
+Chain [2] Iteration: 1100 / 5000 [ 22%]  (Warmup)
+Chain [3] Iteration: 1200 / 5000 [ 24%]  (Warmup)
+Chain [4] Iteration: 1200 / 5000 [ 24%]  (Warmup)
+Chain [2] Iteration: 1200 / 5000 [ 24%]  (Warmup)
 Chain [1] Iteration: 1200 / 5000 [ 24%]  (Warmup)
-Chain [4] Iteration: 1400 / 5000 [ 28%]  (Warmup)
-Chain [3] Iteration: 1400 / 5000 [ 28%]  (Warmup)
-Chain [2] Iteration: 1400 / 5000 [ 28%]  (Warmup)
+Chain [3] Iteration: 1300 / 5000 [ 26%]  (Warmup)
+Chain [4] Iteration: 1300 / 5000 [ 26%]  (Warmup)
 Chain [1] Iteration: 1300 / 5000 [ 26%]  (Warmup)
-Chain [4] Iteration: 1500 / 5000 [ 30%]  (Warmup)
-Chain [3] Iteration: 1500 / 5000 [ 30%]  (Warmup)
-Chain [2] Iteration: 1500 / 5000 [ 30%]  (Warmup)
+Chain [2] Iteration: 1300 / 5000 [ 26%]  (Warmup)
+Chain [3] Iteration: 1400 / 5000 [ 28%]  (Warmup)
+Chain [4] Iteration: 1400 / 5000 [ 28%]  (Warmup)
+Chain [2] Iteration: 1400 / 5000 [ 28%]  (Warmup)
 Chain [1] Iteration: 1400 / 5000 [ 28%]  (Warmup)
-Chain [4] Iteration: 1600 / 5000 [ 32%]  (Warmup)
-Chain [3] Iteration: 1600 / 5000 [ 32%]  (Warmup)
-Chain [2] Iteration: 1600 / 5000 [ 32%]  (Warmup)
+Chain [3] Iteration: 1500 / 5000 [ 30%]  (Warmup)
+Chain [4] Iteration: 1500 / 5000 [ 30%]  (Warmup)
+Chain [2] Iteration: 1500 / 5000 [ 30%]  (Warmup)
 Chain [1] Iteration: 1500 / 5000 [ 30%]  (Warmup)
-Chain [4] Iteration: 1700 / 5000 [ 34%]  (Warmup)
-Chain [3] Iteration: 1700 / 5000 [ 34%]  (Warmup)
+Chain [3] Iteration: 1600 / 5000 [ 32%]  (Warmup)
+Chain [4] Iteration: 1600 / 5000 [ 32%]  (Warmup)
+Chain [2] Iteration: 1600 / 5000 [ 32%]  (Warmup)
 Chain [1] Iteration: 1600 / 5000 [ 32%]  (Warmup)
+Chain [3] Iteration: 1700 / 5000 [ 34%]  (Warmup)
+Chain [4] Iteration: 1700 / 5000 [ 34%]  (Warmup)
 Chain [2] Iteration: 1700 / 5000 [ 34%]  (Warmup)
-Chain [4] Iteration: 1800 / 5000 [ 36%]  (Warmup)
-Chain [3] Iteration: 1800 / 5000 [ 36%]  (Warmup)
 Chain [1] Iteration: 1700 / 5000 [ 34%]  (Warmup)
+Chain [3] Iteration: 1800 / 5000 [ 36%]  (Warmup)
+Chain [4] Iteration: 1800 / 5000 [ 36%]  (Warmup)
 Chain [2] Iteration: 1800 / 5000 [ 36%]  (Warmup)
-Chain [4] Iteration: 1900 / 5000 [ 38%]  (Warmup)
-Chain [3] Iteration: 1900 / 5000 [ 38%]  (Warmup)
 Chain [1] Iteration: 1800 / 5000 [ 36%]  (Warmup)
+Chain [3] Iteration: 1900 / 5000 [ 38%]  (Warmup)
+Chain [4] Iteration: 1900 / 5000 [ 38%]  (Warmup)
 Chain [2] Iteration: 1900 / 5000 [ 38%]  (Warmup)
+Chain [1] Iteration: 1900 / 5000 [ 38%]  (Warmup)
 Chain [4] Iteration: 2000 / 5000 [ 40%]  (Warmup)
 Chain [3] Iteration: 2000 / 5000 [ 40%]  (Warmup)
-Chain [1] Iteration: 1900 / 5000 [ 38%]  (Warmup)
 Chain [2] Iteration: 2000 / 5000 [ 40%]  (Warmup)
 Chain [4] Iteration: 2100 / 5000 [ 42%]  (Warmup)
-Chain [3] Iteration: 2100 / 5000 [ 42%]  (Warmup)
 Chain [1] Iteration: 2000 / 5000 [ 40%]  (Warmup)
+Chain [3] Iteration: 2100 / 5000 [ 42%]  (Warmup)
 Chain [2] Iteration: 2100 / 5000 [ 42%]  (Warmup)
 Chain [4] Iteration: 2200 / 5000 [ 44%]  (Warmup)
-Chain [3] Iteration: 2200 / 5000 [ 44%]  (Warmup)
 Chain [1] Iteration: 2100 / 5000 [ 42%]  (Warmup)
-Chain [4] Iteration: 2300 / 5000 [ 46%]  (Warmup)
+Chain [3] Iteration: 2200 / 5000 [ 44%]  (Warmup)
 Chain [2] Iteration: 2200 / 5000 [ 44%]  (Warmup)
-Chain [3] Iteration: 2300 / 5000 [ 46%]  (Warmup)
-Chain [4] Iteration: 2400 / 5000 [ 48%]  (Warmup)
+Chain [4] Iteration: 2300 / 5000 [ 46%]  (Warmup)
 Chain [1] Iteration: 2200 / 5000 [ 44%]  (Warmup)
+Chain [3] Iteration: 2300 / 5000 [ 46%]  (Warmup)
 Chain [2] Iteration: 2300 / 5000 [ 46%]  (Warmup)
-Chain [3] Iteration: 2400 / 5000 [ 48%]  (Warmup)
+Chain [4] Iteration: 2400 / 5000 [ 48%]  (Warmup)
 Chain [1] Iteration: 2300 / 5000 [ 46%]  (Warmup)
+Chain [3] Iteration: 2400 / 5000 [ 48%]  (Warmup)
+Chain [2] Iteration: 2400 / 5000 [ 48%]  (Warmup)
 Chain [4] Iteration: 2500 / 5000 [ 50%]  (Warmup)
 Chain [4] Iteration: 2501 / 5000 [ 50%]  (Sampling)
-Chain [2] Iteration: 2400 / 5000 [ 48%]  (Warmup)
+Chain [1] Iteration: 2400 / 5000 [ 48%]  (Warmup)
 Chain [3] Iteration: 2500 / 5000 [ 50%]  (Warmup)
 Chain [3] Iteration: 2501 / 5000 [ 50%]  (Sampling)
-Chain [1] Iteration: 2400 / 5000 [ 48%]  (Warmup)
 Chain [2] Iteration: 2500 / 5000 [ 50%]  (Warmup)
 Chain [2] Iteration: 2501 / 5000 [ 50%]  (Sampling)
 Chain [4] Iteration: 2600 / 5000 [ 52%]  (Sampling)
+Chain [3] Iteration: 2600 / 5000 [ 52%]  (Sampling)
 Chain [1] Iteration: 2500 / 5000 [ 50%]  (Warmup)
 Chain [1] Iteration: 2501 / 5000 [ 50%]  (Sampling)
-Chain [3] Iteration: 2600 / 5000 [ 52%]  (Sampling)
-Chain [2] Iteration: 2600 / 5000 [ 52%]  (Sampling)
-Chain [2] Iteration: 2700 / 5000 [ 54%]  (Sampling)
-Chain [4] Iteration: 2700 / 5000 [ 54%]  (Sampling)
-Chain [1] Iteration: 2600 / 5000 [ 52%]  (Sampling)
 Chain [3] Iteration: 2700 / 5000 [ 54%]  (Sampling)
-Chain [2] Iteration: 2800 / 5000 [ 56%]  (Sampling)
-Chain [2] Iteration: 2900 / 5000 [ 58%]  (Sampling)
-Chain [4] Iteration: 2800 / 5000 [ 56%]  (Sampling)
-Chain [1] Iteration: 2700 / 5000 [ 54%]  (Sampling)
+Chain [1] Iteration: 2600 / 5000 [ 52%]  (Sampling)
+Chain [4] Iteration: 2700 / 5000 [ 54%]  (Sampling)
+Chain [2] Iteration: 2600 / 5000 [ 52%]  (Sampling)
 Chain [3] Iteration: 2800 / 5000 [ 56%]  (Sampling)
-Chain [2] Iteration: 3000 / 5000 [ 60%]  (Sampling)
-Chain [2] Iteration: 3100 / 5000 [ 62%]  (Sampling)
-Chain [4] Iteration: 2900 / 5000 [ 58%]  (Sampling)
+Chain [1] Iteration: 2700 / 5000 [ 54%]  (Sampling)
+Chain [4] Iteration: 2800 / 5000 [ 56%]  (Sampling)
 Chain [3] Iteration: 2900 / 5000 [ 58%]  (Sampling)
 Chain [1] Iteration: 2800 / 5000 [ 56%]  (Sampling)
-Chain [2] Iteration: 3200 / 5000 [ 64%]  (Sampling)
-Chain [2] Iteration: 3300 / 5000 [ 66%]  (Sampling)
-Chain [4] Iteration: 3000 / 5000 [ 60%]  (Sampling)
+Chain [2] Iteration: 2700 / 5000 [ 54%]  (Sampling)
+Chain [4] Iteration: 2900 / 5000 [ 58%]  (Sampling)
 Chain [3] Iteration: 3000 / 5000 [ 60%]  (Sampling)
 Chain [1] Iteration: 2900 / 5000 [ 58%]  (Sampling)
-Chain [2] Iteration: 3400 / 5000 [ 68%]  (Sampling)
-Chain [2] Iteration: 3500 / 5000 [ 70%]  (Sampling)
-Chain [4] Iteration: 3100 / 5000 [ 62%]  (Sampling)
 Chain [3] Iteration: 3100 / 5000 [ 62%]  (Sampling)
+Chain [4] Iteration: 3000 / 5000 [ 60%]  (Sampling)
+Chain [2] Iteration: 2800 / 5000 [ 56%]  (Sampling)
 Chain [1] Iteration: 3000 / 5000 [ 60%]  (Sampling)
-Chain [2] Iteration: 3600 / 5000 [ 72%]  (Sampling)
-Chain [4] Iteration: 3200 / 5000 [ 64%]  (Sampling)
-Chain [2] Iteration: 3700 / 5000 [ 74%]  (Sampling)
 Chain [3] Iteration: 3200 / 5000 [ 64%]  (Sampling)
+Chain [4] Iteration: 3100 / 5000 [ 62%]  (Sampling)
 Chain [1] Iteration: 3100 / 5000 [ 62%]  (Sampling)
-Chain [2] Iteration: 3800 / 5000 [ 76%]  (Sampling)
-Chain [4] Iteration: 3300 / 5000 [ 66%]  (Sampling)
-Chain [2] Iteration: 3900 / 5000 [ 78%]  (Sampling)
 Chain [3] Iteration: 3300 / 5000 [ 66%]  (Sampling)
+Chain [2] Iteration: 2900 / 5000 [ 58%]  (Sampling)
 Chain [1] Iteration: 3200 / 5000 [ 64%]  (Sampling)
-Chain [2] Iteration: 4000 / 5000 [ 80%]  (Sampling)
-Chain [4] Iteration: 3400 / 5000 [ 68%]  (Sampling)
-Chain [2] Iteration: 4100 / 5000 [ 82%]  (Sampling)
+Chain [4] Iteration: 3200 / 5000 [ 64%]  (Sampling)
 Chain [3] Iteration: 3400 / 5000 [ 68%]  (Sampling)
 Chain [1] Iteration: 3300 / 5000 [ 66%]  (Sampling)
-Chain [2] Iteration: 4200 / 5000 [ 84%]  (Sampling)
-Chain [4] Iteration: 3500 / 5000 [ 70%]  (Sampling)
-Chain [2] Iteration: 4300 / 5000 [ 86%]  (Sampling)
+Chain [4] Iteration: 3300 / 5000 [ 66%]  (Sampling)
 Chain [3] Iteration: 3500 / 5000 [ 70%]  (Sampling)
+Chain [2] Iteration: 3000 / 5000 [ 60%]  (Sampling)
 Chain [1] Iteration: 3400 / 5000 [ 68%]  (Sampling)
-Chain [2] Iteration: 4400 / 5000 [ 88%]  (Sampling)
-Chain [4] Iteration: 3600 / 5000 [ 72%]  (Sampling)
-Chain [2] Iteration: 4500 / 5000 [ 90%]  (Sampling)
 Chain [3] Iteration: 3600 / 5000 [ 72%]  (Sampling)
+Chain [4] Iteration: 3400 / 5000 [ 68%]  (Sampling)
 Chain [1] Iteration: 3500 / 5000 [ 70%]  (Sampling)
-Chain [2] Iteration: 4600 / 5000 [ 92%]  (Sampling)
-Chain [4] Iteration: 3700 / 5000 [ 74%]  (Sampling)
-Chain [2] Iteration: 4700 / 5000 [ 94%]  (Sampling)
 Chain [3] Iteration: 3700 / 5000 [ 74%]  (Sampling)
+Chain [2] Iteration: 3100 / 5000 [ 62%]  (Sampling)
 Chain [1] Iteration: 3600 / 5000 [ 72%]  (Sampling)
-Chain [2] Iteration: 4800 / 5000 [ 96%]  (Sampling)
-Chain [4] Iteration: 3800 / 5000 [ 76%]  (Sampling)
+Chain [4] Iteration: 3500 / 5000 [ 70%]  (Sampling)
 Chain [3] Iteration: 3800 / 5000 [ 76%]  (Sampling)
-Chain [2] Iteration: 4900 / 5000 [ 98%]  (Sampling)
 Chain [1] Iteration: 3700 / 5000 [ 74%]  (Sampling)
-Chain [2] Iteration: 5000 / 5000 [100%]  (Sampling)
-Chain [2] 
-Chain [2] Elapsed Time: 3636 seconds (Warm-up)
-Chain [2] 1330.16 seconds (Sampling)
-Chain [2] 4966.16 seconds (Total)
-Chain [2] 
-Chain [2] 
-16:43:49 - cmdstanpy - INFO - Chain [2] done processing
-Chain [4] Iteration: 3900 / 5000 [ 78%]  (Sampling)
+Chain [4] Iteration: 3600 / 5000 [ 72%]  (Sampling)
+Chain [2] Iteration: 3200 / 5000 [ 64%]  (Sampling)
 Chain [3] Iteration: 3900 / 5000 [ 78%]  (Sampling)
 Chain [1] Iteration: 3800 / 5000 [ 76%]  (Sampling)
-Chain [4] Iteration: 4000 / 5000 [ 80%]  (Sampling)
 Chain [3] Iteration: 4000 / 5000 [ 80%]  (Sampling)
+Chain [4] Iteration: 3700 / 5000 [ 74%]  (Sampling)
 Chain [1] Iteration: 3900 / 5000 [ 78%]  (Sampling)
-Chain [4] Iteration: 4100 / 5000 [ 82%]  (Sampling)
+Chain [2] Iteration: 3300 / 5000 [ 66%]  (Sampling)
 Chain [3] Iteration: 4100 / 5000 [ 82%]  (Sampling)
 Chain [1] Iteration: 4000 / 5000 [ 80%]  (Sampling)
-Chain [4] Iteration: 4200 / 5000 [ 84%]  (Sampling)
+Chain [4] Iteration: 3800 / 5000 [ 76%]  (Sampling)
 Chain [3] Iteration: 4200 / 5000 [ 84%]  (Sampling)
 Chain [1] Iteration: 4100 / 5000 [ 82%]  (Sampling)
-Chain [4] Iteration: 4300 / 5000 [ 86%]  (Sampling)
+Chain [4] Iteration: 3900 / 5000 [ 78%]  (Sampling)
+Chain [2] Iteration: 3400 / 5000 [ 68%]  (Sampling)
 Chain [3] Iteration: 4300 / 5000 [ 86%]  (Sampling)
 Chain [1] Iteration: 4200 / 5000 [ 84%]  (Sampling)
-Chain [4] Iteration: 4400 / 5000 [ 88%]  (Sampling)
+Chain [4] Iteration: 4000 / 5000 [ 80%]  (Sampling)
 Chain [3] Iteration: 4400 / 5000 [ 88%]  (Sampling)
 Chain [1] Iteration: 4300 / 5000 [ 86%]  (Sampling)
-Chain [4] Iteration: 4500 / 5000 [ 90%]  (Sampling)
+Chain [2] Iteration: 3500 / 5000 [ 70%]  (Sampling)
+Chain [4] Iteration: 4100 / 5000 [ 82%]  (Sampling)
 Chain [3] Iteration: 4500 / 5000 [ 90%]  (Sampling)
 Chain [1] Iteration: 4400 / 5000 [ 88%]  (Sampling)
-Chain [4] Iteration: 4600 / 5000 [ 92%]  (Sampling)
 Chain [3] Iteration: 4600 / 5000 [ 92%]  (Sampling)
+Chain [4] Iteration: 4200 / 5000 [ 84%]  (Sampling)
 Chain [1] Iteration: 4500 / 5000 [ 90%]  (Sampling)
-Chain [4] Iteration: 4700 / 5000 [ 94%]  (Sampling)
+Chain [2] Iteration: 3600 / 5000 [ 72%]  (Sampling)
 Chain [3] Iteration: 4700 / 5000 [ 94%]  (Sampling)
 Chain [1] Iteration: 4600 / 5000 [ 92%]  (Sampling)
-Chain [4] Iteration: 4800 / 5000 [ 96%]  (Sampling)
+Chain [4] Iteration: 4300 / 5000 [ 86%]  (Sampling)
 Chain [3] Iteration: 4800 / 5000 [ 96%]  (Sampling)
 Chain [1] Iteration: 4700 / 5000 [ 94%]  (Sampling)
-Chain [4] Iteration: 4900 / 5000 [ 98%]  (Sampling)
+Chain [2] Iteration: 3700 / 5000 [ 74%]  (Sampling)
+Chain [4] Iteration: 4400 / 5000 [ 88%]  (Sampling)
 Chain [3] Iteration: 4900 / 5000 [ 98%]  (Sampling)
 Chain [1] Iteration: 4800 / 5000 [ 96%]  (Sampling)
-Chain [4] Iteration: 5000 / 5000 [100%]  (Sampling)
-Chain [4] 
-Chain [4] Elapsed Time: 3559 seconds (Warm-up)
-Chain [4] 2431.37 seconds (Sampling)
-Chain [4] 5990.37 seconds (Total)
-Chain [4] 
-Chain [4] 
-17:00:53 - cmdstanpy - INFO - Chain [4] done processing
 Chain [3] Iteration: 5000 / 5000 [100%]  (Sampling)
 Chain [3] 
-Chain [3] Elapsed Time: 3577.51 seconds (Warm-up)
-Chain [3] 2433.22 seconds (Sampling)
-Chain [3] 6010.73 seconds (Total)
+Chain [3] Elapsed Time: 2524.39 seconds (Warm-up)
+Chain [3] 1134.15 seconds (Sampling)
+Chain [3] 3658.54 seconds (Total)
 Chain [3] 
 Chain [3] 
-17:01:13 - cmdstanpy - INFO - Chain [3] done processing
+03:28:47 - cmdstanpy - INFO - Chain [3] done processing
+Chain [4] Iteration: 4500 / 5000 [ 90%]  (Sampling)
 Chain [1] Iteration: 4900 / 5000 [ 98%]  (Sampling)
+Chain [2] Iteration: 3800 / 5000 [ 76%]  (Sampling)
 Chain [1] Iteration: 5000 / 5000 [100%]  (Sampling)
 Chain [1] 
-Chain [1] Elapsed Time: 3676.55 seconds (Warm-up)
-Chain [1] 2449.63 seconds (Sampling)
-Chain [1] 6126.18 seconds (Total)
+Chain [1] Elapsed Time: 2580.46 seconds (Warm-up)
+Chain [1] 1122.9 seconds (Sampling)
+Chain [1] 3703.36 seconds (Total)
 Chain [1] 
 Chain [1] 
-17:03:09 - cmdstanpy - INFO - Chain [1] done processing
-17:03:09 - cmdstanpy - WARNING - Non-fatal error during sampling:
+03:29:32 - cmdstanpy - INFO - Chain [1] done processing
+Chain [4] Iteration: 4600 / 5000 [ 92%]  (Sampling)
+Chain [2] Iteration: 3900 / 5000 [ 78%]  (Sampling)
+Chain [4] Iteration: 4700 / 5000 [ 94%]  (Sampling)
+Chain [4] Iteration: 4800 / 5000 [ 96%]  (Sampling)
+Chain [2] Iteration: 4000 / 5000 [ 80%]  (Sampling)
+Chain [4] Iteration: 4900 / 5000 [ 98%]  (Sampling)
+Chain [2] Iteration: 4100 / 5000 [ 82%]  (Sampling)
+Chain [4] Iteration: 5000 / 5000 [100%]  (Sampling)
+Chain [4] 
+Chain [4] Elapsed Time: 2511.95 seconds (Warm-up)
+Chain [4] 1421.36 seconds (Sampling)
+Chain [4] 3933.31 seconds (Total)
+Chain [4] 
+Chain [4] 
+03:33:22 - cmdstanpy - INFO - Chain [4] done processing
+Chain [2] Iteration: 4200 / 5000 [ 84%]  (Sampling)
+Chain [2] Iteration: 4300 / 5000 [ 86%]  (Sampling)
+Chain [2] Iteration: 4400 / 5000 [ 88%]  (Sampling)
+Chain [2] Iteration: 4500 / 5000 [ 90%]  (Sampling)
+Chain [2] Iteration: 4600 / 5000 [ 92%]  (Sampling)
+Chain [2] Iteration: 4700 / 5000 [ 94%]  (Sampling)
+Chain [2] Iteration: 4800 / 5000 [ 96%]  (Sampling)
+Chain [2] Iteration: 4900 / 5000 [ 98%]  (Sampling)
+Chain [2] Iteration: 5000 / 5000 [100%]  (Sampling)
+Chain [2] 
+Chain [2] Elapsed Time: 2553.15 seconds (Warm-up)
+Chain [2] 2006.71 seconds (Sampling)
+Chain [2] 4559.87 seconds (Total)
+Chain [2] 
+Chain [2] 
+03:43:49 - cmdstanpy - INFO - Chain [2] done processing
+03:43:49 - cmdstanpy - WARNING - Non-fatal error during sampling:
 Exception: normal_lpdf: Scale parameter is 0, but must be positive! (in 'vl_trans_pred.stan', line 872, column 4 to line 874, column 111)
 	Exception: normal_lpdf: Scale parameter is 0, but must be positive! (in 'vl_trans_pred.stan', line 872, column 4 to line 874, column 111)
-	Exception: beta_lpdf: Random variable is nan, but must be in the interval [0, 1] (in 'vl_trans_pred.stan', line 1126, column 4 to column 118)
+	Exception: binomial_lpmf: Probability parameter is nan, but must be in the interval [0, 1] (in 'vl_trans_pred.stan', line 1125, column 4 to column 95)
 	Exception: normal_lpdf: Location parameter is inf, but must be finite! (in 'vl_trans_pred.stan', line 872, column 4 to line 874, column 111)
 	Exception: normal_lpdf: Location parameter is inf, but must be finite! (in 'vl_trans_pred.stan', line 872, column 4 to line 874, column 111)
 Exception: normal_lpdf: Scale parameter is 0, but must be positive! (in 'vl_trans_pred.stan', line 872, column 4 to line 874, column 111)
 	Exception: normal_lpdf: Scale parameter is 0, but must be positive! (in 'vl_trans_pred.stan', line 872, column 4 to line 874, column 111)
-	Exception: beta_lpdf: Random variable is nan, but must be in the interval [0, 1] (in 'vl_trans_pred.stan', line 1126, column 4 to column 118)
-	Exception: normal_lpdf: Location parameter is inf, but must be finite! (in 'vl_trans_pred.stan', line 872, column 4 to line 874, column 111)
-	Exception: normal_lpdf: Location parameter is inf, but must be finite! (in 'vl_trans_pred.stan', line 872, column 4 to line 874, column 111)
-Exception: normal_lpdf: Scale parameter is 0, but must be positive! (in 'vl_trans_pred.stan', line 872, column 4 to line 874, column 111)
-	Exception: normal_lpdf: Scale parameter is 0, but must be positive! (in 'vl_trans_pred.stan', line 872, column 4 to line 874, column 111)
-	Exception: beta_lpdf: Random variable is nan, but must be in the interval [0, 1] (in 'vl_trans_pred.stan', line 1126, column 4 to column 118)
-	Exception: normal_lpdf: Location parameter is inf, but must be finite! (in 'vl_trans_pred.stan', line 872, column 4 to line 874, column 111)
+	Exception: binomial_lpmf: Probability parameter is nan, but must be in the interval [0, 1] (in 'vl_trans_pred.stan', line 1125, column 4 to column 95)
+	Exception: Exception: normal_lcdf: Scale parameter is 0, but must be positive! (in 'vl_trans_pred.stan', line 42, column 4 to column 52) (in 'vl_trans_pred.stan', line 617, column 2 to line 618, column 106)
 	Exception: normal_lpdf: Location parameter is inf, but must be finite! (in 'vl_trans_pred.stan', line 872, column 4 to line 874, column 111)
 Exception: normal_lpdf: Scale parameter is 0, but must be positive! (in 'vl_trans_pred.stan', line 872, column 4 to line 874, column 111)
 	Exception: normal_lpdf: Scale parameter is 0, but must be positive! (in 'vl_trans_pred.stan', line 872, column 4 to line 874, column 111)
-	Exception: beta_lpdf: Random variable is nan, but must be in the interval [0, 1] (in 'vl_trans_pred.stan', line 1126, column 4 to column 118)
+	Exception: binomial_lpmf: Probability parameter is nan, but must be in the interval [0, 1] (in 'vl_trans_pred.stan', line 1125, column 4 to column 95)
+	Exception: lognormal_lcdf: Scale parameter is inf, but must be positive finite! (in 'vl_trans_pred.stan', line 747, column 6 to line 750, column 72)
 	Exception: normal_lpdf: Location parameter is inf, but must be finite! (in 'vl_trans_pred.stan', line 872, column 4 to line 874, column 111)
+Exception: normal_lpdf: Scale parameter is 0, but must be positive! (in 'vl_trans_pred.stan', line 872, column 4 to line 874, column 111)
+	Exception: normal_lpdf: Scale parameter is 0, but must be positive! (in 'vl_trans_pred.stan', line 872, column 4 to line 874, column 111)
+	Exception: binomial_lpmf: Probability parameter is nan, but must be in the interval [0, 1] (in 'vl_trans_pred.stan', line 1125, column 4 to column 95)
+	Exception: Exception: normal_lcdf: Scale parameter is 0, but must be positive! (in 'vl_trans_pred.stan', line 42, column 4 to column 52) (in 'vl_trans_pred.stan', line 619, column 2 to line 620, column 112)
 	Exception: normal_lpdf: Location parameter is inf, but must be finite! (in 'vl_trans_pred.stan', line 872, column 4 to line 874, column 111)
-                    0.025          0.25           0.5          0.75         0.975      ess_bulk     ess_tail     r_hat
-variable                                                                                                              
-lp__        -31466.352975 -31236.973000 -31113.523000 -30992.408250 -30740.540650           NaN          NaN       NaN
-mu_0             4.085200      4.100411      4.107872      4.115828      4.130494   3653.058648  5748.637351  1.003678
-omega_mu         0.637336      0.653529      0.662349      0.671019      0.687824   1397.354199  2472.153395  1.001729
-sigma_0          0.503926      0.517736      0.524918      0.532011      0.546111   1093.274356  1794.959723  1.001245
-omega_sigma      0.189446      0.230824      0.251002      0.270585      0.306733    822.872228  1269.336493  1.006274
-fnr              0.026333      0.032674      0.036001      0.039587      0.046617   4264.285565  6005.270236  1.000693
-txr              0.111289      0.119448      0.123737      0.127871      0.135864   6698.822179  7260.001799  1.000500
-theta_un_tx      0.449342      0.530182      0.570741      0.608085      0.679165   5223.893544  6705.497899  1.000173
-mu_un_tx         1.800714      2.421181      2.691915      2.880564      3.128002   2387.541325  3029.334866  1.001464
-sigma_un_tx      0.599318      0.757042      0.866991      1.002552      1.283776   2641.161338  4010.961408  1.000668
-theta_tx         0.879303      0.883725      0.886051      0.888245      0.892438  14244.625905  7810.493679  1.000722
-mu_tx            3.266808      3.355571      3.397327      3.436451      3.505478  10126.783058  7293.087365  1.000488
-sigma_tx         1.074598      1.123044      1.150393      1.178732      1.242145   9681.483688  7205.266915  1.000562
-beta_extra       0.005438      0.008592      0.010535      0.012735      0.017743  13846.665474  6677.787942  0.999971
-beta_tx          0.000299      0.003197      0.006738      0.011516      0.022434   7805.184849  4578.944608  1.000432
+                    0.025          0.25           0.5          0.75         0.975     ess_bulk     ess_tail     r_hat
+variable                                                                                                             
+lp__        -31458.634900 -31203.516500 -31081.796000 -30957.177250 -30729.814650          NaN          NaN       NaN
+mu_0             4.085738      4.100190      4.108206      4.115881      4.130487  2569.550029  4026.660423  1.000575
+omega_mu         0.637369      0.654469      0.662974      0.671840      0.689202  1063.603787  2047.020392  1.002105
+sigma_0          0.503003      0.515763      0.523039      0.530514      0.545225   843.079077  1445.214253  1.002064
+omega_sigma      0.191127      0.235011      0.255921      0.275661      0.311624   571.882322   864.567108  1.002147
+fnr              0.026286      0.032449      0.035974      0.039604      0.046768  2915.639664  4648.872644  1.000813
+txr              0.110933      0.119468      0.123776      0.128067      0.136105  3915.199284  5145.229395  1.000486
+theta_un_tx      0.442574      0.529907      0.570323      0.609157      0.675399  3287.761707  4914.634775  1.000916
+mu_un_tx         1.819593      2.438583      2.698823      2.885603      3.139689  1578.106436  2210.071744  1.002155
+sigma_un_tx      0.590634      0.751471      0.860532      0.993675      1.272159  1690.028754  2735.768603  1.002407
+theta_tx         0.879273      0.883795      0.886057      0.888345      0.892559  8591.124340  6738.305292  0.999853
+mu_tx            3.268522      3.356439      3.398728      3.437121      3.508015  5698.124969  6220.417033  1.000334
+sigma_tx         1.076018      1.121894      1.149609      1.178910      1.240108  5887.561385  6240.290888  1.000185
+beta_extra       0.005309      0.008590      0.010545      0.012837      0.017855  9574.957235  5974.273210  1.002274
+beta_tx          0.000312      0.003139      0.006697      0.011477      0.022411  6261.572905  3576.774648  1.000033
 Estimated transmission rate with a viral load of 2.3 log10 copies/mL:
-      0.025   0.250     0.500     0.750     0.975
-0  0.003254  0.0056  0.007654  0.010704  0.022326
+      0.025     0.250     0.500     0.750     0.975
+0  0.003283  0.005651  0.007676  0.010566  0.022723
 Estimated transmission rate with a viral load of 3 log10 copies/mL:
-      0.025     0.250     0.500     0.750    0.975
-0  0.015712  0.026086  0.034639  0.046155  0.07962
+      0.025     0.250     0.500     0.750     0.975
+0  0.015856  0.026296  0.034654  0.045785  0.080794
